@@ -477,7 +477,7 @@ html {
   height: 400px;
 }
 
-.schedule-text h1 {
+.schedule-text .h1 {
   color: #80CFB4;
   text-transform: uppercase;
   font-weight: bold;
@@ -512,7 +512,7 @@ html {
   height: 180px;
 }
 
-.long h1 {
+.long .h1 {
   color: #80CFB4;
   text-transform: uppercase;
   font-weight: bold;
